@@ -130,7 +130,16 @@ def distance(p1, p2):
 # =============================================================================
 city = Entity(model='models/map.glb', scale=1.6, position=(0, 0.5, 0), metallic=0.2, smoothness=0.4)
 
-car = Entity(model='models/car.glb', scale=1, position=Vec3(-31,1,68.7), rotation=Vec3(0,-140,0), metallic=5, smoothness=0.9)
+# CAR - NEW COLOR: Azure (#007FFF) + Magenta (#FF00FF) mix = #BF3FFF (Neon Purple-Blue)
+car = Entity(
+    model='models/car.glb', 
+    scale=1, 
+    position=Vec3(-31,1,68.7), 
+    rotation=Vec3(0,-140,0), 
+    metallic=5, 
+    smoothness=0.9,
+    color=color.hex('#BF3FFF')  # Neon Purple-Blue (Azure + Magenta mix)
+)
 # Make sure car is slightly above ground (y=1)
 car.y = 1
 
